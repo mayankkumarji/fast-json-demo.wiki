@@ -9,7 +9,7 @@
   Rails 5.2+
 
 * Database initialization 
-rake db:setup
+  rake db:setup
 
   Setup instructions
 
