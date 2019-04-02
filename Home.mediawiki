@@ -1,0 +1,30 @@
+# README
+
+* Ruby version 2.6.1
+
+* System dependencies 
+  postgres
+
+* Configuration 
+  Rails 5.2+
+
+* Database initialization 
+rake db:setup
+
+  Setup instructions
+
+ gem install bundler
+
+ bundle install
+
+ To reproduce issue run in rails console
+
+ UserAuthenticatedSerializer.new(User.first).serializable_hash
+
+Backtrace output
+  user = User.first
+  begin
+   UserAuthenticatedSerializer.new(user).serializable_hash
+  rescue => e
+    puts e.backtrace
+  end
