@@ -11,7 +11,7 @@
 * Database initialization 
   rake db:setup
 
-  Setup instructions
+* Setup instructions
 
  gem install bundler
 
